@@ -4,8 +4,8 @@ import FaucetArtifact from './TokenFaucet.json';
 
 // Configuration: Read from .env file
 // (Make sure your frontend/.env file has these variables!)
-export const TOKEN_ADDRESS = import.meta.env.VITE_TOKEN_ADDRESS;
-export const FAUCET_ADDRESS = import.meta.env.VITE_FAUCET_ADDRESS;
+export const TOKEN_ADDRESS = "0x291BaC458BB8D7e640eCdA66C009d26Ba80b33b3";
+export const FAUCET_ADDRESS = "0xbCD09fDe7aA4C1b92751c3bdaE6374F60613DD70";
 
 // Debugging: This will print the addresses to the console so you can verify them
 console.log("--- DEBUGGING CONTRACTS ---");
